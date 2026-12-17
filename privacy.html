@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mildly — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #F5F1E9;
+      --card: #FAF7F1;
+      --ink: #1F2421;
+      --muted: #585E5A;
+      --edge: rgba(31, 36, 33, 0.12);
+      --celadon: #2D6250;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Plus Jakarta Sans", "SF Pro Text", sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header { margin-bottom: 28px; }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--celadon);
+      font-weight: 600;
+    }
+    h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 500;
+      font-size: 36px;
+      line-height: 1.15;
+      margin: 8px 0 6px;
+    }
+    h2 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 500;
+      font-size: 22px;
+      margin: 0 0 10px;
+    }
+    .subtitle { color: var(--muted); margin: 0; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--edge);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    p, li { color: var(--muted); margin: 0 0 10px; }
+    p:last-child, ul:last-child, li:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 0 0 10px; }
+    a { color: var(--celadon); }
+    footer { margin-top: 28px; font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Mildly · Privacy Policy</div>
+      <h1>Your health journal stays on your iPhone.</h1>
+      <p class="subtitle">Effective December 15, 2026 · Applies to Mildly for iOS and Mildly Widgets</p>
+    </header>
+
+    <section>
+      <h2>1. Zero-Account, Local-First Architecture</h2>
+      <p>Mildly is designed around strict data minimization. Mildly does not operate user accounts, does not run advertising or analytics SDKs, does not track you across apps or websites, and does not sell or share your data with data brokers or third parties.</p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored on Your iPhone</h2>
+      <p>Entries you choose to log—medication schedules and dose timestamps, user-entered dose notes, injection sites, supply labels, meal/portion nutrition logs (protein, fiber, and hydration only), daily check-ins (food noise, symptom tags, optional period marker), manual weigh-ins, and optional medication box/vial photos—are stored locally on your iPhone in an iOS protected store excluded from iCloud backup. Medication photos are encrypted at rest with AES-256-GCM using a key stored in your device Keychain.</p>
+    </section>
+
+    <section>
+      <h2>3. Optional Apple Health (HealthKit) Access</h2>
+      <p>If you choose to connect Apple Health, Mildly requests read-only access to dietary protein, dietary fiber, dietary water, body mass (weight), lean body mass, and body fat percentage. Apple Health data is read transiently in memory to display live daily totals and weight trends. Mildly never writes to Apple Health, never stores HealthKit samples in its database, and never includes HealthKit samples in CSV/JSON exports, clinician PDFs, milestone cards, or widgets.</p>
+    </section>
+
+    <section>
+      <h2>4. Camera, Photos, Face ID &amp; Speech Dictation</h2>
+      <ul>
+        <li><strong>Camera &amp; Photo Picker:</strong> Meal photos are analyzed on your iPhone to suggest protein, fiber, and hydration estimates. Photos selected via Apple's system photo picker only grant access to the specific image you pick.</li>
+        <li><strong>Face ID / Passcode Vault Lock:</strong> Optional biometric/passcode locking uses Apple's LocalAuthentication framework on-device. Mildly never receives your biometric data.</li>
+        <li><strong>Speech Dictation:</strong> Voice dictation uses Apple's on-device Speech Recognition by default. If on-device speech assets are unavailable, Mildly asks before using Apple's online speech recognition, which sends only that dictation audio to Apple under Apple's privacy policy.</li>
+        <li><strong>Notifications &amp; Widgets:</strong> Dose, supply, and trial reminders are scheduled locally on-device. Home Screen and Lock Screen widgets display only aggregate nutrition progress and rhythm phase—never medication names, weights, or Apple Health data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Purchases &amp; Subscriptions</h2>
+      <p>Optional Mildly Plus subscriptions are processed exclusively by Apple through StoreKit and the App Store. Mildly receives only verified subscription entitlement status from Apple and never sees your payment card or Apple Account billing details.</p>
+    </section>
+
+    <section>
+      <h2>6. Retention, Export, Consent Withdrawal &amp; Deletion</h2>
+      <p>Your local entries remain on your iPhone until you delete them or uninstall Mildly. At any time, you can:</p>
+      <ul>
+        <li>Export your full history as CSV or JSON for free in <strong>Journey</strong>.</li>
+        <li>Revoke HealthKit, Camera, Microphone, Speech Recognition, or Notification permissions in <strong>iOS Settings</strong>.</li>
+        <li>Withdraw journal consent and permanently erase all local data, encrypted photos, Keychain keys, widget snapshots, and scheduled reminders via <strong>Journey → Settings → Delete all local data</strong>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Non-Medical Wellness Scope</h2>
+      <p>Mildly is a personal wellness and logging companion. It does not provide medical advice, clinical diagnosis, or dosing recommendations. Always consult your prescribing clinician before making any medical or medication decisions.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+      <p>Questions or privacy requests: <a href="mailto:anthony@rapidai.dev">anthony@rapidai.dev</a> · <a href="./support.html">Mildly Support</a></p>
+    </section>
+
+    <footer>
+      © 2026 Mildly · <a href="./support.html">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+    </footer>
+  </main>
+</body>
+</html>
